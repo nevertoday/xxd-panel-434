@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 434｜Perforated Wash Stamp: keeps the photograph above and turns the lower half into a watercolour stamp diagram on a pale cool grey-white ground. The scene is miniaturised into one perforated stamp, with a pen-drawn border, wet-on-wet washes, ink-dot strokes and reserved whites. A postmark and wavy cancellation lines press a corner and break past the edge. Hues follow the photograph in a high-key light wash, analogous colours plus one complementary touch. The stamp sits just left of centre with short notes at upper right, lower left and below. The corner title names a place or object, the postmark carries the month, and each note is two small lines in any language, Chinese in simplified characters when used. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-434 or asks for a perforated watercolour stamp or pale travel postmark from a photo.",
+  "short_description": "齿孔淡彩：把照片里的场景收成淡彩齿孔邮票，票边写上月份邮戳和短注",
+  "zh-CN": {
+    "name": "齿孔淡彩",
+    "tagline": "把照片里的场景收成淡彩齿孔邮票，票边写上月份邮戳和短注。",
+    "look": "上半留着原照片的真实摄影风貌，场景、地点和物件都在，这里不加新的字。下半换成冷灰白底上的淡彩邮票，场景被微缩进钢笔勾出的齿孔框，湿画法淡彩、墨点皴和透亮的留白收成框中框，邮戳和波浪注销线压住票角并越出齿孔破框；颜色随照片走，明度和纯度锁在高调淡彩里，同类色统在一起，只夹入补色，看起来清冽、安静，并带着怀旧。邮票偏在中央左侧，上方空余多于下方，图文只占下半中央很小的范围，空白明显多于图文，页边距都宽，不碰画边，空白处不加装饰。票角标题取照片里的地点或物件，邮戳写月份，右上、左下和正下分列短注，注文字行短而叠放，用手绘细箭头引向票面，不写感想，像旅行手账页边上的字；文字不限语种，用到中文时一律写简体。",
+    "traits": [
+      "钢笔齿孔框",
+      "湿画淡彩与墨点",
+      "破框的邮戳注销线",
+      "高调同类色淡彩",
+      "手账页边短注"
+    ],
+    "good": [
+      "地点清楚的安静风景：一段海岸、一条石巷、一扇朝海的窗",
+      "能单独成题的物件和吃食：一只瓷瓶、一杯冰饮、一枝白花",
+      "人和动物处在具体地方里：雪径上的一个人、冬湖里的一只天鹅、窗边的一只猫"
+    ],
+    "poor": [
+      "想把下半铺满、在空白处加装饰，或让图文碰到边缘",
+      "要在注释里写感想、改用繁体，或去掉齿孔、邮戳和注销线",
+      "抽不出地点或物件来做票角标题的画面"
+    ]
+  },
+  "en": {
+    "name": "Perforated Wash Stamp",
+    "tagline": "Turns a photo's scene into one pale perforated stamp, with a month postmark and short margin notes.",
+    "look": "The upper half keeps the photograph as it was taken: the place, the objects and the light stay, and no new words are added there. The lower half sets a pale watercolour stamp on a cool grey-white ground, the scene miniaturised inside a pen-drawn perforated border, with wet-on-wet light washes, ink-dot strokes and luminous reserved whites, so it sits in a frame within a frame; a postmark and wavy cancellation lines press a corner and break past the perforations, and the colour follows the photograph in a high-key light wash, analogous hues with a complementary touch, crisp, quiet and nostalgic. The stamp sits just left of centre, with more room above than below; image and text take only a small central part of the lower half, empty space clearly outweighs them, the margins are wide, nothing touches the edges, and the blanks have no decoration. The corner title names a place or object from the photograph, the postmark carries the month, and short stacked notes at the upper right, the lower left and directly below point to the stamp with thin hand-drawn arrows, without reflections, like writing in a travel journal's margin; any language may be used, and Chinese, when used, is in simplified characters.",
+    "traits": [
+      "Pen-drawn perforated border",
+      "Wet light wash and ink dots",
+      "Postmark breaking the edge",
+      "High-key analogous pale colour",
+      "Travel-journal margin notes"
+    ],
+    "good": [
+      "A quiet place with a clear identity: a stretch of coast, a stone alley, a window onto the sea",
+      "An object or something to eat that can carry a title: a porcelain vase, an iced drink, a white flower",
+      "A person or an animal in a definite place: someone on a snowy path, a swan on a winter pond, a cat by a window"
+    ],
+    "poor": [
+      "Requests to fill the lower half, decorate the empty areas, or let image and text touch the edges",
+      "Requests for reflections in the notes, traditional Chinese characters, or no perforations, postmark or cancellation",
+      "Pictures with no place or object that can become the title at the stamp corner"
+    ]
+  },
+  "ja": {
+    "name": "目打ち淡彩",
+    "tagline": "写真の場面を淡い水彩の目打ち切手に収め、月の消印と短い注を添えます。",
+    "look": "上半分は撮ったままの写真で、場所と物と光が残り、新しい文字は入りません。下半分は冷たい灰白の地の上の淡彩切手で、場面はペンで描いた目打ちの枠へ縮められ、にじませた淡彩と墨の点、光を残した白で枠の中の枠になり、消印と波線の抹消が角を押さえて目打ちの外まではみ出し、色は写真に沿ってハイキーの淡彩に置かれ、似た色でまとまり、補色はほんのさわりだけで、清らかで静か、少し懐かしい感じです。切手は中央より左に寄り、上の空きが下より広く、絵と字は下半分の中央の小さな範囲だけを占め、余白のほうが明らかに多く、まわりの余白は広く、端には触れず、空きに飾りは足しません。角の題は写真の場所か物から取り、消印には月が入り、右上と左下と真下に短い注が分かれ、短い行を重ね、細い手描きの矢印で切手を指し、感想は書かず、旅の手帳の余白のような字で、言語は問わず、中国語にするときは簡体字にします。",
+    "traits": [
+      "ペンの目打ち枠",
+      "にじむ淡彩と墨点",
+      "枠を破る消印",
+      "ハイキーの同系淡彩",
+      "手帳の余白の短注"
+    ],
+    "good": [
+      "場所のわかる静かな風景：海岸、石の路地、海に向いた窓",
+      "題にできる物や食べ物：磁器の瓶、アイスドリンク、白い花",
+      "具体的な場所にいる人や動物：雪の道の人、冬の池の白鳥、窓辺の猫"
+    ],
+    "poor": [
+      "下半分を埋めたい、余白に飾りを足したい、図や字を端まで寄せたい場合",
+      "注に感想を書きたい、繁体字にしたい、目打ちや消印や抹消線を省きたい場合",
+      "切手の角の題になる場所も物もない画面"
+    ]
+  },
+  "ko": {
+    "name": "천공 담채",
+    "tagline": "사진 속 장면을 옅은 담채 천공 우표로 모으고, 달 소인과 짧은 주를 붙입니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라 장소와 물건과 빛이 남고, 새 글자는 들어가지 않습니다. 아래쪽은 차고 옅은 회색빛 흰 바탕 위의 담채 우표로, 장면은 펜으로 그린 천공 테두리 안으로 줄어들고, 젖은 종이에 번진 담채와 먹점, 빛을 남긴 여백으로 틀 안의 틀이 되며, 소인과 물결 말소선이 모서리를 누르고 천공 밖으로 나가며, 색은 사진을 따르되 밝고 옅은 담채에 머물고, 비슷한 색으로 모이며 보색은 아주 조금만 들어 맑고 서늘하고 고요하며 그리운 느낌이 납니다. 우표는 가운데에서 왼쪽으로 치우치고 위 여백이 아래보다 넓으며, 그림과 글자는 아래쪽 가운데의 작은 부분만 차지해 빈칸이 분명히 더 많고, 가장자리 여백은 넓고 끝에 닿지 않으며 빈칸에는 장식을 넣지 않습니다. 모서리 제목은 사진 속 장소나 물건에서 오고, 소인에는 달이 들어가며, 오른쪽 위와 왼쪽 아래와 바로 아래에 짧은 주가 나뉘어 짧은 줄로 겹치고, 가는 손그림 화살표가 우표를 가리키며, 감상은 쓰지 않고 여행 수첩 여백의 글처럼 두며, 언어는 가리지 않고, 중국어를 쓸 때는 간체로 씁니다.",
+    "traits": [
+      "펜으로 그린 천공 테두리",
+      "번진 담채와 먹점",
+      "테두리를 넘는 소인",
+      "밝고 옅은 유사색",
+      "여행 수첩 여백의 짧은 주"
+    ],
+    "good": [
+      "장소가 분명한 조용한 풍경: 해안, 돌담 골목, 바다를 향한 창",
+      "제목이 될 물건과 먹을 것: 도자기 병, 얼음 음료, 흰 꽃",
+      "구체적인 곳에 있는 사람과 동물: 눈길의 사람, 겨울 호수의 백조, 창가의 고양이"
+    ],
+    "poor": [
+      "아래쪽을 채우거나, 빈칸에 장식을 넣거나, 그림과 글자를 가장자리에 붙이고 싶은 경우",
+      "주에 감상을 쓰거나, 번체자를 쓰거나, 천공과 소인과 말소선을 빼고 싶은 경우",
+      "우표 모서리 제목으로 삼을 장소나 물건이 없는 화면"
+    ]
+  },
+  "ar": {
+    "name": "طابع مثقّب باهت",
+    "tagline": "يحوّل مشهد الصورة إلى طابع مثقّب بألوان مائية فاتحة، مع ختم للشهر وحواشٍ قصيرة.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، فيبقى المكان والأشياء والضوء، ولا تُضاف كلمات جديدة. يصير النصف السفلي طابعًا مائيًا باهتًا على أرضية بيضاء رمادية باردة: يُصغَّر المشهد داخل إطار مثقّب مرسوم بالقلم، بألوان تُغسل وهي رطبة ونقط حبر وبياض محجوز مضيء، فيستقر المشهد في إطار داخل إطار، ويضغط الختم وخطوط الإبطال المموّجة على ركنه ويتجاوزان الثقوب، وتتبع الألوان الصورة في غسلة فاتحة عالية الإضاءة وقليلة التشبع، ألوان متقاربة مع لمسة مكمّلة، بانطباع صافٍ وهادئ وحنين. يقع الطابع يسار الوسط بقليل، والفراغ فوقه أوسع مما تحته، ولا تشغل الصورة والنص إلا حيّزًا صغيرًا وسط النصف السفلي، فيغلب الفراغ، والهوامش عريضة ولا يلمس شيء الحواف ولا تُضاف زينة إلى الفراغ. يُؤخذ عنوان الركن من مكان أو شيء في الصورة، ويحمل الختم الشهر، وتتوزع حواشٍ قصيرة في أعلى اليمين وأسفل اليسار وتحت الطابع، في أسطر قصيرة متراكبة وأسهم رفيعة مرسومة باليد، من دون خواطر، ككتابة في هامش دفتر سفر، بأي لسان كان، وإذا استُعملت الصينية فهي بالأحرف المبسّطة.",
+    "traits": [
+      "إطار مثقّب مرسوم بالقلم",
+      "غسلة مائية فاتحة ونقط حبر",
+      "ختم يتجاوز الثقوب",
+      "ألوان باهتة متقاربة",
+      "حواشٍ كهامش دفتر سفر"
+    ],
+    "good": [
+      "مكان هادئ واضح الهوية: شاطئ، زقاق حجري، نافذة على البحر",
+      "شيء أو طعام يصلح عنوانًا: مزهرية خزف، شراب مثلّج، زهرة بيضاء",
+      "شخص أو حيوان في مكان بعينه: شخص على درب ثلجي، بجعة في بركة شتوية، قطة عند نافذة"
+    ],
+    "poor": [
+      "طلب ملء النصف السفلي، أو زينة في الفراغ، أو ملامسة الصورة والنص للحواف",
+      "طلب خواطر في الحواشي، أو صينية تقليدية، أو حذف الثقوب والختم وخطوط الإبطال",
+      "صورة لا مكان فيها ولا شيء يصلح عنوانًا لركن الطابع"
+    ]
+  }
+}

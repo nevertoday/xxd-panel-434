@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 434"
+  short_description: "齿孔淡彩：把照片里的场景收成淡彩齿孔邮票，票边写上月份邮戳和短注"
+  default_prompt: "Use $xxd-panel-434 to turn my photo into Perforated Wash Stamp artwork."
