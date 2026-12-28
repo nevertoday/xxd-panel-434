@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 434｜Perforated Wash Stamp: keeps the photograph above and turns the lower half into a watercolour stamp diagram on a pale cool grey-white ground. The scene is miniaturised into one perforated stamp, with a pen-drawn border, wet-on-wet washes, ink-dot strokes and reserved whites. A postmark and wavy cancellation lines press a corner and break past the edge. Hues follow the photograph in a high-key light wash, analogous colours plus one complementary touch. The stamp sits just left of centre with short notes at upper right, lower left and below. The corner title names a place or object, the postmark carries the month, and each note is two small lines in any language, Chinese in simplified characters when used. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-434 or asks for a perforated watercolour stamp or pale travel postmark from a photo.",
-  "short_description": "齿孔淡彩：把照片里的场景收成淡彩齿孔邮票，票边写上月份邮戳和短注",
+  "short_description": "锯齿小方框·湿画法淡彩·旅行集邮贴：把照片里的场景收成淡彩齿孔邮票，票边写上月份邮戳和短注",
   "zh-CN": {
-    "name": "齿孔淡彩",
+    "name": "锯齿小方框·湿画法淡彩·旅行集邮贴",
+    "old_name": "齿孔淡彩",
+    "open": "整片风景缩成纸中央一枚齿孔邮票，暗色都退成清浅淡彩。票角压着月戳，边上伸来三根细箭头作注。",
+    "points": [
+      {
+        "title": "邮戳自己也挨了批注",
+        "text": "圆戳骑在齿孔角上，波浪线甩出框外。雪林公路那张，「邮戳·1月」的箭头指回圆戳。连邮戳都和旁白搭上话，它就不像事后硬盖的装饰。整张票和外头的字合成了一页。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "顺着弯箭头去逛小桥",
+        "text": "三根细箭头把看画顺序定好了。雪岸天鹅那张，视线先落在白天鹅上。顺着右上那根长弯箭头，目光就拐向角落的积雪小桥。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "邮票摆在中央偏左，给破框的波浪线留出空位。三处注释分放右上、左下和正下，围成三角。四边把边距留宽，字和箭头才不挤。",
+    "trick_prompt": "冷灰白底，居中偏左画齿孔水彩邮票，高调淡彩。邮戳和波浪线压角破框，右上、左下、正下配小字与细箭头，四边留宽边距。",
+    "when": "带季节或地点感的风景、静物照：雪路车辙、湖边栈道、岸边水鸟。",
     "tagline": "把照片里的场景收成淡彩齿孔邮票，票边写上月份邮戳和短注。",
     "look": "上半留着原照片的真实摄影风貌，场景、地点和物件都在，这里不加新的字。下半换成冷灰白底上的淡彩邮票，场景被微缩进钢笔勾出的齿孔框，湿画法淡彩、墨点皴和透亮的留白收成框中框，邮戳和波浪注销线压住票角并越出齿孔破框；颜色随照片走，明度和纯度锁在高调淡彩里，同类色统在一起，只夹入补色，看起来清冽、安静，并带着怀旧。邮票偏在中央左侧，上方空余多于下方，图文只占下半中央很小的范围，空白明显多于图文，页边距都宽，不碰画边，空白处不加装饰。票角标题取照片里的地点或物件，邮戳写月份，右上、左下和正下分列短注，注文字行短而叠放，用手绘细箭头引向票面，不写感想，像旅行手账页边上的字；文字不限语种，用到中文时一律写简体。",
     "traits": [
